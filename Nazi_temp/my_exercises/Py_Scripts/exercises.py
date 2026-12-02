@@ -65,4 +65,21 @@ class Exercises:
 
         function(45) 
      
+    def ex6(self):
+
+        # Method 1 - Naive
+        mylist1 = []
+        for x in range(1000):    
+            if x % 3 == 0:
+                 mylist1.append(x)
+        #print(mylist1)
+
+        # Method 2 - List Comprehension 
+        mylist2 = []
+        #print( [x for x in range(1000) if x % 3 == 0])
+
+        # Method 3 - range()
+        init_list = list(range(1000))
+        divisible_by_3 = init_list[::3] # Slice starting at 0, ending at the end, skipping by 3
+        #print(divisible_by_3)
         
